@@ -1,0 +1,92 @@
+[
+  {
+    "id": "M018",
+    "customer_message": "payment failed but money debited from my account",
+    "intent": "payment_failed",
+    "reply": "Sorry for the trouble. If money was debited, it is automatically reversed within 5-7 working days. Please share your UPI transaction ID so we can check it for you.",
+    "policy_rule_used": "1",
+    "needs_human": false,
+    "words": 29
+  },
+  {
+    "id": "M010",
+    "customer_message": "sir paisa kat gaya but course nahi khula asap",
+    "intent": "payment_failed",
+    "reply": "Maaf kijiye, aapko takleef hui. Agar paisa kat gaya hai, to 5-7 working days mein auto-reversal ho jata hai. Kripya apna UPI transaction ID share karein, hum check karenge.",
+    "policy_rule_used": "1",
+    "needs_human": false,
+    "words": 29
+  },
+  {
+    "id": "M012",
+    "customer_message": "Bhai refund process kya hai? 3 din pehle liya tha ?",
+    "intent": "refund_request",
+    "reply": "Dhanyavaad. Purchase ke 7 din ke andar full refund possible hai, agar course ka 30% se kam hissa dekha ho. Aapka order 3 din purana hai, to bas yeh batayein ki ab tak kitna course dekha hai, hum check karke bataenge.",
+    "policy_rule_used": "2",
+    "needs_human": true,
+    "words": 41
+  },
+  {
+    "id": "M170",
+    "customer_message": "I want refund, course not useful ?",
+    "intent": "refund_request",
+    "reply": "Thanks for letting us know. A full refund is possible within 7 days of purchase if under 30% of the course is watched. Could you share your purchase date and roughly how much you have watched? If you are not eligible, we can offer a course switch.",
+    "policy_rule_used": "2",
+    "needs_human": true,
+    "words": 47
+  },
+  {
+    "id": "M005",
+    "customer_message": "Urgent!! Test pass kiya, certificate kab milega? thanks",
+    "intent": "certificate_not_received",
+    "reply": "Test pass karne par badhai. Certificate final test pass karne ke 24 ghante ke andar issue ho jata hai. Agar naam mein correction chahiye, to usme 48 ghante lagte hain.",
+    "policy_rule_used": "3",
+    "needs_human": false,
+    "words": 30
+  },
+  {
+    "id": "M006",
+    "customer_message": "hello sir, otp nahi aa raha login ke liye asap",
+    "intent": "login_issue",
+    "reply": "Maaf kijiye, OTP nahi aane se pareshani hui. Kripya apna registered mobile number aur email share karein, taaki hum aapka account check kar sakein.",
+    "policy_rule_used": "none",
+    "needs_human": true,
+    "words": 24
+  },
+  {
+    "id": "M061",
+    "customer_message": "Hello sir, module 3 locked even after payment? thanks",
+    "intent": "course_access",
+    "reply": "Sorry about that. Please share the registered email or phone number and your payment confirmation or UPI transaction ID, so we can check why module 3 is locked.",
+    "policy_rule_used": "none",
+    "needs_human": true,
+    "words": 28
+  },
+  {
+    "id": "M024",
+    "customer_message": "Hi, EMI option hai kya 1499 wale course pe asap",
+    "intent": "price_question",
+    "reply": "Abhi EMI available nahi hai. Data Analytics Pro ki fees Rs 1,499 hai, aur abhi koi discount code bhi nahi chal raha. Hamare baaki courses Rs 249 per course hain.",
+    "policy_rule_used": "5",
+    "needs_human": false,
+    "words": 30
+  },
+  {
+    "id": "M046",
+    "customer_message": "Hi, 100% job guarantee hai na?",
+    "intent": "job_guarantee_question",
+    "reply": "Hum job ya placement ka koi guarantee nahi dete. Course mein aapko skills, practice aur ek certificate milta hai, jo aapki taiyari ke liye hota hai.",
+    "policy_rule_used": "4",
+    "needs_human": false,
+    "words": 26
+  },
+  {
+    "id": "M009",
+    "customer_message": "Bhai please stop sending messages thanks",
+    "intent": "stop_messages",
+    "reply": "You have been unsubscribed.",
+    "policy_rule_used": "6",
+    "needs_human": false,
+    "words": 4
+  }
+]
